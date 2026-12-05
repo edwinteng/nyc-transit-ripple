@@ -1,0 +1,8 @@
+{
+  "computed_utc": "2026-12-05T04:55:12.037770",
+  "rows": 5128169,
+  "baseline_days": 28,
+  "slot_min": 30,
+  "min_days_for_ok": 3,
+  "exclude_recent_hours": 3.0
+}
